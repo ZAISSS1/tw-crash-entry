@@ -1,0 +1,5 @@
+_src/data/*
+!_src/data/info.csv
+_src/web/data.json
+_src/*.log
+__pycache__/
